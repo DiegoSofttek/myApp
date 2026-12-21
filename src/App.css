@@ -47,6 +47,7 @@
 html body{
   width: 100%;
   overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .card {
@@ -59,7 +60,7 @@ html body{
 
 .button-login{
   border: none;
-  background-color: green;
+  background-color: var(--purple);
   color: white;
   font-weight: bold;
   margin-top: 1rem;
@@ -102,10 +103,88 @@ html body{
 }
 
 @media(min-width: 768px){
+  #root > div:first-child{
+    padding: 16px 13px 14px !important;
+  }
+
+  #root > div:first-child .title{
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 53px;
+    transform: translate(-1px, 1px);
+  }
+
+  #root > div:first-child > .ant-row button{
+    height: 48px;
+    padding: 0 24px;
+    font-size: 20px;
+  }
+
+  #root > div:first-child > .ant-row button + button{
+    margin-left: 24px;
+  }
+
   .auth-container{
     flex-direction: row;
-    margin-top: 4rem;
-    max-height: 500px;
+    width: calc(100% - 4rem);
+    max-width: 1500px;
+    height: 750px;
+    max-height: 750px;
+    margin-top: 6rem;
+  }
+
+  .auth-fields{
+    width: 50%;
+    margin: 6rem 4.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .auth-fields h2{
+    margin-bottom: calc(7.5rem + 3px);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 48px;
+  }
+
+  .auth-fields label{
+    font-size: 21px;
+  }
+
+  .auth-fields .ant-row{
+    row-gap: 28px !important;
+    transform: translateY(-1px);
+  }
+
+  .auth-fields .ant-row > .ant-col{
+    min-height: 87px;
+  }
+
+  .auth-fields input.input,
+  .auth-fields .ant-input-affix-wrapper.input{
+    height: 59px !important;
+    padding: 11px 16px;
+    font-size: 24px;
+  }
+
+  .auth-fields .ant-input-affix-wrapper .ant-input{
+    font-size: 24px !important;
+  }
+
+  .auth-fields .ant-input-password-icon{
+    font-size: 24px;
+  }
+
+  .auth-fields > div:last-child{
+    margin-top: 48px !important;
+    transform: translateY(-1px);
+  }
+
+  .auth-fields > div:last-child button{
+    width: 109px;
+    height: 48px;
+    padding: 0;
+    font-size: 18px;
   }
 }
 

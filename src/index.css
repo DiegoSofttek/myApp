@@ -1,5 +1,5 @@
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
@@ -11,6 +11,20 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.auth-fields > .ant-row {
+  transform: translateY(-1px);
+}
+
+.auth-fields > .ant-row .ant-col > .ant-input-lg,
+.auth-fields > .ant-row .ant-col > .ant-input-affix-wrapper-lg {
+  height: 59px;
+  min-height: 59px;
+}
+
+.auth-fields > div:last-child {
+  transform: translateY(-1px);
 }
 
 a {
