@@ -91,7 +91,7 @@ export default function Navbar() {
       {
         backgroundColor: '#722ed1',
         width: '100%',
-        padding: '10px'
+        padding: '15px'
       }
     }>
       <Row>
@@ -104,7 +104,7 @@ export default function Navbar() {
                 }
               }>
 
-              <h1 className='title' style={{margin: '0', padding: '0'}}>
+              <h1 className='title' style={{margin: '0', padding: '0', fontSize: '44px', transform: 'translateY(-8px)'}}>
                 To-Do List
               </h1>
 
@@ -112,11 +112,11 @@ export default function Navbar() {
                 (
                   <>
                     <div style={{display: 'flex', gap: '1rem', alignItems: 'center', justifyContent: 'center'}}>
-                      <h2 style={{color: 'white', fontSize: '20px', margin: '0'}}>
+                      <h2 style={{color: 'white', fontSize: '30px', margin: '0'}}>
                         { localUser && <>Hola {localUser.name} {localUser.lastname}</>}
                         {/* {localUser && <>{name + ' ' + lastname}</>}  */}
                       </h2>
-                      <Button onClick={logout} color='red' variant='solid' style={{fontWeight: 'bold'}}>Log Out</Button>
+                      <Button onClick={logout} color='red' variant='solid' style={{fontWeight: 'bold', height: '48px', padding: '0 28px', fontSize: '20px'}}>Log Out</Button>
                     </div>
                   </>
                 )
@@ -127,11 +127,12 @@ export default function Navbar() {
                       {
                         display: 'flex', 
                         justifyContent: 'space-between', 
-                        alignItems: 'center', 
+                        alignItems: 'center',
+                        transform: 'translate(3px, 3px)',
                       }
                     }>
-                      <Button onClick={registerNavigate} style={{fontWeight: 'bold', backgroundColor: 'white'}} color='purple' variant='text'>Registrate</Button>
-                      <Button onClick={loginNavigate} color="orange" variant="solid" style={{fontWeight: 'bold', margin: '0 0 0 1rem'}}>Log In</Button>
+                      <Button onClick={registerNavigate} style={{fontWeight: 'bold', backgroundColor: 'white', height: '48px', padding: '0 24px', fontSize: '20px'}} color='purple' variant='text'>Registrate</Button>
+                      <Button onClick={loginNavigate} color="orange" variant="solid" style={{fontWeight: 'bold', margin: '0 0 0 24px', height: '48px', padding: '0 21px', fontSize: '20px'}}>Log In</Button>
                     </div>
                   </>
                 ) 
