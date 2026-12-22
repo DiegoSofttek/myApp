@@ -67,3 +67,75 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+/* Match the desktop reference scale. */
+#root > div:first-child {
+  padding: 15px;
+}
+
+#root > div:first-child .title {
+  font-size: 45px;
+}
+
+#root > div:first-child .ant-btn {
+  height: 48px;
+  padding: 0 23px;
+  font-size: 21px;
+  border-radius: 12px;
+}
+
+#root > div:first-child .ant-btn + .ant-btn {
+  margin-left: 24px;
+}
+
+.auth-container {
+  width: 1500px;
+  height: 750px;
+  margin: 96px auto 0;
+}
+
+.auth-fields {
+  margin: 96px 72px;
+  padding-bottom: 48px;
+}
+
+.auth-fields h2 {
+  font-size: 32px;
+  line-height: 48px;
+  margin-bottom: 120px;
+}
+
+.auth-fields .ant-row {
+  gap: 24px normal;
+  margin: 0 -12px;
+}
+
+.auth-fields .ant-col {
+  padding: 0 12px;
+}
+
+.auth-fields label {
+  font-size: 21px;
+}
+
+.auth-fields .ant-input-lg,
+.auth-fields .ant-input-affix-wrapper-lg {
+  height: 60px;
+  padding: 11px 16px;
+  font-size: 24px;
+}
+
+.auth-fields .ant-input-affix-wrapper-lg .ant-input {
+  font-size: 24px;
+}
+
+.auth-fields > div:last-child {
+  margin-top: 48px;
+}
+
+.auth-fields > div:last-child .ant-btn {
+  height: 48px;
+  padding: 0 23px;
+  font-size: 21px;
+  border-radius: 12px;
+}
