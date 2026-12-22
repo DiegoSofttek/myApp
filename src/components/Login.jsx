@@ -58,11 +58,11 @@ export default function Login() {
         </Col>
 
         <Col xs={24} md={12} className='auth-fields'>
-          <h2>Inicía Sesión</h2>
+          <h2>Iniciá Sesión</h2>
 
           {error && <p className='error'>{error}</p>}
           
-          <Row gutter={[16, 16]}>
+          <Row gutter={[16, 24]}>
             <Col xs={24}>
                 <label>Email:</label>
                 <Input
@@ -90,7 +90,7 @@ export default function Login() {
             </Col>
           </Row>
 
-          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '2rem'}}>
+          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '3rem'}}>
             <Button 
               onClick={login} 
               color='purple' 
