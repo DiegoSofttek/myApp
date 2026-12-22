@@ -87,11 +87,70 @@ export default function Navbar() {
   }
 
   return (
-    <div style={
+    <>
+      <style>{`
+        .auth-container {
+          width: 1500px !important;
+          height: 750px !important;
+          margin: 96px auto 0 !important;
+        }
+
+        .img-auth-container {
+          height: 750px !important;
+        }
+
+        .auth-fields {
+          margin: 96px 72px !important;
+          padding-bottom: 48px !important;
+        }
+
+        .auth-fields h2 {
+          font-size: 32px !important;
+          line-height: 48px !important;
+          margin-bottom: 120px !important;
+        }
+
+        .auth-fields .ant-row {
+          row-gap: 24px !important;
+          margin-right: -12px !important;
+          margin-left: -12px !important;
+        }
+
+        .auth-fields .ant-col {
+          padding-right: 12px !important;
+          padding-left: 12px !important;
+        }
+
+        .auth-fields .input {
+          min-height: 60px !important;
+          padding: 11px 16px !important;
+          font-size: 24px !important;
+        }
+
+        .auth-fields .ant-input-password input {
+          font-size: 24px !important;
+        }
+
+        .auth-fields .ant-input-password-icon,
+        .auth-fields .ant-input-suffix {
+          font-size: 24px !important;
+        }
+
+        .auth-fields > div:last-child {
+          margin-top: 48px !important;
+        }
+
+        .auth-fields > div:last-child .ant-btn {
+          height: 48px !important;
+          padding: 0 23px !important;
+          font-size: 21px !important;
+        }
+      `}</style>
+      <div style={
       {
         backgroundColor: '#722ed1',
         width: '100%',
-        padding: '10px'
+        padding: '15px'
       }
     }>
       <Row>
@@ -104,7 +163,7 @@ export default function Navbar() {
                 }
               }>
 
-              <h1 className='title' style={{margin: '0', padding: '0'}}>
+              <h1 className='title' style={{margin: '0', padding: '0', fontSize: '45px', lineHeight: '54px'}}>
                 To-Do List
               </h1>
 
@@ -130,8 +189,8 @@ export default function Navbar() {
                         alignItems: 'center', 
                       }
                     }>
-                      <Button onClick={registerNavigate} style={{fontWeight: 'bold', backgroundColor: 'white'}} color='purple' variant='text'>Registrate</Button>
-                      <Button onClick={loginNavigate} color="orange" variant="solid" style={{fontWeight: 'bold', margin: '0 0 0 1rem'}}>Log In</Button>
+                      <Button onClick={registerNavigate} style={{fontWeight: 'bold', backgroundColor: 'white', height: '48px', padding: '0 23px', fontSize: '21px'}} color='purple' variant='text'>Registrate</Button>
+                      <Button onClick={loginNavigate} color="orange" variant="solid" style={{fontWeight: 'bold', margin: '0 0 0 24px', height: '48px', padding: '0 23px', fontSize: '21px'}}>Log In</Button>
                     </div>
                   </>
                 ) 
@@ -139,6 +198,7 @@ export default function Navbar() {
             </div>
         </Col>
       </Row>
-    </div>
+      </div>
+    </>
   )
 }
