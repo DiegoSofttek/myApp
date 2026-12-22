@@ -48,7 +48,79 @@ export default function Login() {
     }
 
   return (
-    <div className='auth-container'>
+    <>
+      <style>{`
+        @media (min-width: 1200px) {
+          .auth-container {
+            width: min(1500px, calc(100vw - 64px));
+            height: 750px;
+            margin: 126px auto 0;
+          }
+
+          .auth-container > .ant-row {
+            width: 100%;
+            height: 100%;
+          }
+
+          .img-auth-container,
+          .img-auth {
+            height: 750px;
+          }
+
+          .img-auth {
+            width: 100%;
+            object-fit: cover;
+          }
+
+          .auth-fields {
+            margin: 96px 72px;
+            padding-bottom: 48px;
+          }
+
+          .auth-fields h2 {
+            margin-bottom: 120px;
+            font-size: 32px;
+            line-height: 48px;
+          }
+
+          .auth-fields label {
+            font-size: 21px;
+          }
+
+          .auth-fields .ant-row {
+            row-gap: 24px;
+            margin-right: -12px;
+            margin-left: -12px;
+          }
+
+          .auth-fields .ant-col {
+            padding-right: 12px;
+            padding-left: 12px;
+          }
+
+          .auth-fields .ant-input,
+          .auth-fields .ant-input-affix-wrapper {
+            height: 60px;
+            font-size: 24px;
+          }
+
+          .auth-fields .ant-input-affix-wrapper {
+            padding: 11px 16px;
+          }
+
+          .auth-fields .ant-input-affix-wrapper .ant-input {
+            height: 36px;
+            font-size: 24px;
+          }
+
+          .auth-fields .ant-btn {
+            min-height: 48px;
+            padding: 0 23px;
+            font-size: 21px;
+          }
+        }
+      `}</style>
+      <div className='auth-container'>
       {/* {JSON.stringify(user)} */}
       {/* {JSON.stringify(user.providerData[0].uid)} */}
       
@@ -90,7 +162,7 @@ export default function Login() {
             </Col>
           </Row>
 
-          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '2rem'}}>
+          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '3rem'}}>
             <Button 
               onClick={login} 
               color='purple' 
@@ -101,6 +173,7 @@ export default function Login() {
           </div>
         </Col>
       </Row>
-    </div>
+      </div>
+    </>
   )
 }
