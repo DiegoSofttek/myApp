@@ -67,3 +67,23 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+#root > div:first-child {
+  padding: 16px 14px;
+}
+
+h1.title {
+  font-size: 46px;
+  line-height: 1.1;
+  margin-bottom: 0;
+}
+
+#root > div:first-child button {
+  height: 48px;
+  padding: 0 24px;
+  font-size: 20px;
+}
+
+#root > div:first-child button + button {
+  margin-left: 24px;
+}
