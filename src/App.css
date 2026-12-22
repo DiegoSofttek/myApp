@@ -47,6 +47,7 @@
 html body{
   width: 100%;
   overflow-x: hidden;
+  zoom: 1.5;
 }
 
 .card {
@@ -104,7 +105,7 @@ html body{
 @media(min-width: 768px){
   .auth-container{
     flex-direction: row;
-    margin-top: 4rem;
+    margin-top: 0.5rem;
     max-height: 500px;
   }
 }
@@ -130,10 +131,22 @@ html body{
 @media(min-width: 768px){
   .auth-fields{
     width: 50%;
-    margin: 4rem 3rem;
+    margin: 2.5rem 2rem;
   }
   .auth-fields h2{
-    margin-bottom: 5rem;
+    margin-bottom: 1rem;
+    font-size: 21px;
+    line-height: 1.2;
+  }
+  .auth-fields label{
+    font-size: 16px;
+  }
+  .auth-fields .ant-input,
+  .auth-fields .ant-input-affix-wrapper{
+    height: 40px;
+    min-height: 40px;
+    padding: 7px 11px;
+    font-size: 16px;
   }
 
   .register-fields{
