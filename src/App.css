@@ -72,6 +72,26 @@ html body{
   font-size: 30px;
 }
 
+@media(min-width: 768px){
+  #root > div:first-child{
+    padding: 15px 16px !important;
+  }
+
+  .title{
+    font-size: 48px;
+  }
+
+  .title + div button{
+    height: 48px;
+    padding: 0 24px;
+    font-size: 20px;
+  }
+
+  .title + div button + button{
+    margin-left: 24px !important;
+  }
+}
+
 .error{
   background-color: rgb(243, 38, 38);
   color: white;
@@ -95,7 +115,7 @@ html body{
   padding: 0;
   background-color: white;
   border-radius: 0.5rem;
-  max-width: 1000px;
+  max-width: 1500px;
   margin: 0 auto;
   display: flex;
   flex-direction: column; /* Cambia a columna para mejor manejo responsivo */
@@ -104,8 +124,9 @@ html body{
 @media(min-width: 768px){
   .auth-container{
     flex-direction: row;
-    margin-top: 4rem;
-    max-height: 500px;
+    margin-top: 6rem;
+    height: 750px;
+    max-height: 750px;
   }
 }
 
@@ -130,10 +151,34 @@ html body{
 @media(min-width: 768px){
   .auth-fields{
     width: 50%;
-    margin: 4rem 3rem;
+    margin: 6rem 4.5rem;
+    padding-bottom: 3rem;
   }
   .auth-fields h2{
-    margin-bottom: 5rem;
+    font-size: 32px;
+    margin-bottom: 7.5rem;
+  }
+  .auth-fields label{
+    font-size: 21px;
+  }
+  .auth-fields .ant-row{
+    row-gap: 24px !important;
+  }
+  .auth-fields .ant-row + div{
+    margin-top: 48px !important;
+  }
+  .auth-fields .input{
+    min-height: 60px;
+    padding: 11px 16px;
+    font-size: 24px;
+  }
+  .auth-fields .input input{
+    font-size: 24px;
+  }
+  .auth-fields button{
+    height: 48px;
+    padding: 0 22.5px;
+    font-size: 21px;
   }
 
   .register-fields{
