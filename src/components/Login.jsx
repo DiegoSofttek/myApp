@@ -48,23 +48,48 @@ export default function Login() {
     }
 
   return (
-    <div className='auth-container'>
+    <div
+      className='auth-container'
+      style={{
+        width: 'calc(100% - 64px)',
+        maxWidth: '1500px',
+        height: '750px',
+        margin: '96px auto 0',
+      }}
+    >
       {/* {JSON.stringify(user)} */}
       {/* {JSON.stringify(user.providerData[0].uid)} */}
       
-      <Row>
-        <Col xs={24} md={12} className='img-auth-container'>
+      <Row style={{ width: '1500px' }}>
+        <Col
+          xs={24}
+          md={12}
+          className='img-auth-container'
+          style={{ flex: '0 0 751px', maxWidth: '751px' }}
+        >
           <img src='login.jpg' className='img-auth' alt='image auth'></img>
         </Col>
 
-        <Col xs={24} md={12} className='auth-fields'>
-          <h2>Inicía Sesión</h2>
+        <Col
+          xs={24}
+          md={12}
+          className='auth-fields'
+          style={{
+            flex: '0 0 750px',
+            maxWidth: '750px',
+            margin: '108px 72px 0',
+            paddingBottom: '32px',
+          }}
+        >
+          <h2 style={{ fontSize: '32px', lineHeight: '38px', marginBottom: '125px' }}>
+            Inicía Sesión
+          </h2>
 
           {error && <p className='error'>{error}</p>}
           
-          <Row gutter={[16, 16]}>
+          <Row gutter={[16, 33]}>
             <Col xs={24}>
-                <label>Email:</label>
+                <label style={{ fontSize: '20px' }}>Email:</label>
                 <Input
                     size='large'
                     type="email"
@@ -72,12 +97,13 @@ export default function Login() {
                     value={userName}
                     onChange={changeUserName}
                     className='input'
+                    style={{ height: '59px', fontSize: '20px' }}
                 >
                 </Input>
             </Col>
 
             <Col xs={24}>
-                <label>Password:</label>
+                <label style={{ fontSize: '20px' }}>Password:</label>
                 <Input.Password
                     size='large'
                     type="password"
@@ -85,17 +111,18 @@ export default function Login() {
                     value={password}
                     onChange={changePassword}
                     className='input'
+                    style={{ height: '59px', fontSize: '20px' }}
                 >
                 </Input.Password>
             </Col>
           </Row>
 
-          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '2rem'}}>
+          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '48px'}}>
             <Button 
               onClick={login} 
               color='purple' 
               variant='solid' 
-              style={{fontWeight: 'bold'}}
+              style={{fontWeight: 'bold', height: '48px', padding: '0 24px', fontSize: '20px'}}
               disabled={!userName || !password}
             >Log In</Button>
           </div>
