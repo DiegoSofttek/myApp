@@ -91,9 +91,59 @@ export default function Navbar() {
       {
         backgroundColor: '#722ed1',
         width: '100%',
-        padding: '10px'
+        padding: '15px'
       }
     }>
+      <style>{`
+        .card {
+          margin: 48px;
+        }
+
+        .auth-container {
+          width: 1500px;
+          height: 750px;
+          margin: 96px auto 0;
+        }
+
+        .auth-fields {
+          margin: 96px 72px;
+          padding-bottom: 48px;
+        }
+
+        .auth-fields h2 {
+          font-size: 31.5px;
+          margin-bottom: 120px;
+        }
+
+        .auth-fields .ant-row {
+          row-gap: 24px;
+        }
+
+        .auth-fields label {
+          font-size: 21px;
+        }
+
+        .auth-fields .ant-input-lg,
+        .auth-fields .ant-input-affix-wrapper-lg {
+          height: 60px;
+          padding: 10.5px 16.5px;
+          font-size: 24px;
+        }
+
+        .auth-fields .ant-input-password-icon {
+          font-size: 24px;
+        }
+
+        .auth-fields > div:last-child {
+          margin-top: 48px;
+        }
+
+        .auth-fields .ant-btn {
+          height: 48px;
+          padding: 0 22.5px;
+          font-size: 21px;
+        }
+      `}</style>
       <Row>
         <Col xs={24}>
             <div style={
@@ -104,7 +154,7 @@ export default function Navbar() {
                 }
               }>
 
-              <h1 className='title' style={{margin: '0', padding: '0'}}>
+              <h1 className='title' style={{margin: '0', padding: '0', fontSize: '48px', lineHeight: '53px', fontWeight: 700, position: 'relative', left: '-2px', top: '2px'}}>
                 To-Do List
               </h1>
 
@@ -112,11 +162,11 @@ export default function Navbar() {
                 (
                   <>
                     <div style={{display: 'flex', gap: '1rem', alignItems: 'center', justifyContent: 'center'}}>
-                      <h2 style={{color: 'white', fontSize: '20px', margin: '0'}}>
+                      <h2 style={{color: 'white', fontSize: '30px', margin: '0'}}>
                         { localUser && <>Hola {localUser.name} {localUser.lastname}</>}
                         {/* {localUser && <>{name + ' ' + lastname}</>}  */}
                       </h2>
-                      <Button onClick={logout} color='red' variant='solid' style={{fontWeight: 'bold'}}>Log Out</Button>
+                      <Button onClick={logout} color='red' variant='solid' style={{fontWeight: 'bold', height: '48px', padding: '0 22.5px', fontSize: '21px'}}>Log Out</Button>
                     </div>
                   </>
                 )
@@ -127,11 +177,13 @@ export default function Navbar() {
                       {
                         display: 'flex', 
                         justifyContent: 'space-between', 
-                        alignItems: 'center', 
+                        alignItems: 'center',
+                        position: 'relative',
+                        left: '2px'
                       }
                     }>
-                      <Button onClick={registerNavigate} style={{fontWeight: 'bold', backgroundColor: 'white'}} color='purple' variant='text'>Registrate</Button>
-                      <Button onClick={loginNavigate} color="orange" variant="solid" style={{fontWeight: 'bold', margin: '0 0 0 1rem'}}>Log In</Button>
+                      <Button onClick={registerNavigate} style={{fontWeight: 'bold', backgroundColor: 'white', height: '48px', padding: '0 22.5px', fontSize: '21px'}} color='purple' variant='text'>Registrate</Button>
+                      <Button onClick={loginNavigate} color="orange" variant="solid" style={{fontWeight: 'bold', margin: '0 0 0 24px', height: '48px', padding: '0 22.5px', fontSize: '21px'}}>Log In</Button>
                     </div>
                   </>
                 ) 

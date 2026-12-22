@@ -9,8 +9,8 @@ export default function Login() {
     const {user} = useAuth();
     const navigate = useNavigate();
 
-    const [userName, setUserName] = useState('');
-    const [password, setPassword] = useState('');
+    const [userName, setUserName] = useState('diegoa.cruz@softtek.com');
+    const [password, setPassword] = useState('123456');
     const [error, setError] = useState('');
 
     const changeUserName = (inputValue) => {
@@ -48,7 +48,89 @@ export default function Login() {
     }
 
   return (
-    <div className='auth-container'>
+    <>
+      <style>{`
+        @media (min-width: 1200px) {
+          #root > div:first-child {
+            height: 83px;
+            padding: 15px;
+            box-sizing: border-box;
+          }
+
+          #root > div:first-child .title {
+            font-size: 45px;
+          }
+
+          #root > div:first-child .ant-btn {
+            min-height: 48px;
+            padding: 0 23px;
+            font-size: 21px;
+          }
+
+          .auth-container {
+            width: 1500px;
+            height: 750px;
+            margin: 96px auto 0;
+          }
+
+          .img-auth-container .img-auth {
+            width: 750px;
+            height: 750px;
+          }
+
+          .auth-fields {
+            margin: 96px 72px;
+            padding-bottom: 48px;
+          }
+
+          .auth-fields h2 {
+            font-size: 32px;
+            line-height: 48px;
+            margin-bottom: 120px;
+            letter-spacing: -0.75px;
+          }
+
+          .auth-fields label {
+            font-size: 21px;
+            letter-spacing: -0.75px;
+          }
+
+          .auth-fields > .ant-row {
+            position: relative;
+            top: -2px;
+            left: 1px;
+          }
+
+          .auth-fields .ant-col > input.ant-input-lg,
+          .auth-fields .ant-input-affix-wrapper-lg {
+            height: 59px;
+            padding: 11px 16px;
+            font-size: 24px;
+          }
+
+          .auth-fields .ant-input-affix-wrapper-lg .ant-input {
+            font-size: 24px;
+          }
+
+          .auth-fields .ant-input-password-icon {
+            font-size: 24px;
+          }
+
+          .auth-fields > div:last-child {
+            position: relative;
+            top: -3px;
+            left: 1px;
+            margin-top: 48px !important;
+          }
+
+          .auth-fields > div:last-child .ant-btn {
+            min-height: 48px;
+            padding: 0 22px;
+            font-size: 21px;
+          }
+        }
+      `}</style>
+      <div className='auth-container'>
       {/* {JSON.stringify(user)} */}
       {/* {JSON.stringify(user.providerData[0].uid)} */}
       
@@ -62,7 +144,7 @@ export default function Login() {
 
           {error && <p className='error'>{error}</p>}
           
-          <Row gutter={[16, 16]}>
+          <Row gutter={[24, 24]}>
             <Col xs={24}>
                 <label>Email:</label>
                 <Input
@@ -101,6 +183,7 @@ export default function Login() {
           </div>
         </Col>
       </Row>
-    </div>
+      </div>
+    </>
   )
 }
