@@ -91,7 +91,7 @@ export default function Navbar() {
       {
         backgroundColor: '#722ed1',
         width: '100%',
-        padding: '10px'
+        padding: '16.5px 10px'
       }
     }>
       <Row>
