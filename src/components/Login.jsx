@@ -48,7 +48,48 @@ export default function Login() {
     }
 
   return (
-    <div className='auth-container'>
+    <div className='auth-container login-panel'>
+      <style>{`
+        .login-panel {
+          width: 1500px;
+          height: 750px;
+          margin: 126px auto 0;
+        }
+
+        .login-panel > .ant-row {
+          width: 100%;
+          height: 100%;
+        }
+
+        .login-panel .auth-fields {
+          margin: 96px 72px;
+          padding-bottom: 48px;
+        }
+
+        .login-panel .auth-fields h2 {
+          font-size: 31.5px;
+          margin-bottom: 120px;
+        }
+
+        .login-panel .auth-fields label {
+          font-size: 21px;
+        }
+
+        .login-panel .input.ant-input,
+        .login-panel .ant-input-affix-wrapper.input {
+          height: 60px;
+          padding: 11px 17px;
+          font-size: 24px;
+        }
+
+        .login-panel .ant-input-affix-wrapper.input .ant-input {
+          font-size: 24px;
+        }
+
+        .login-panel .ant-input-password-icon {
+          font-size: 24px;
+        }
+      `}</style>
       {/* {JSON.stringify(user)} */}
       {/* {JSON.stringify(user.providerData[0].uid)} */}
       
@@ -62,7 +103,7 @@ export default function Login() {
 
           {error && <p className='error'>{error}</p>}
           
-          <Row gutter={[16, 16]}>
+          <Row gutter={[24, 24]}>
             <Col xs={24}>
                 <label>Email:</label>
                 <Input
@@ -90,12 +131,12 @@ export default function Login() {
             </Col>
           </Row>
 
-          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '2rem'}}>
+          <div style={{display: 'flex', flexDirection: 'row', justifyContent: 'end', marginTop: '3rem'}}>
             <Button 
               onClick={login} 
               color='purple' 
               variant='solid' 
-              style={{fontWeight: 'bold'}}
+              style={{fontWeight: 'bold', fontSize: '21px', height: '48px', padding: '0 22px'}}
               disabled={!userName || !password}
             >Log In</Button>
           </div>
