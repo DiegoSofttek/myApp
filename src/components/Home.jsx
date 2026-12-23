@@ -26,15 +26,16 @@ export default function Home() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    if (!user) navigate('/login');
-  }, [user]);
+    // Wait for the auth state to resolve before redirecting anonymous users.
+    if (user === null) navigate('/login');
+  }, [user, navigate]);
 
   useEffect(() => {
-    if (tasks.length === 0) {
-      getUserPermissionService(user, setUserPermission);
-      readTasksService(setTasks);
-    }
-  }, [tasks]);
+    if (!user || tasks.length !== 0) return;
+
+    getUserPermissionService(user, setUserPermission);
+    readTasksService(setTasks);
+  }, [user, tasks]);
 
   //Crear tarea
   const createTask = async () => {
