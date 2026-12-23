@@ -21,8 +21,7 @@ function App() {
           <div className='card'>
             <Routes>
 
-              {/* Redireccion automática según estado del usuario */}
-              <Route path='/' element={<RedirectRoute />} />
+              <Route path='/' element={<Home />} />
 
               <Route
                 path='/login'
@@ -44,7 +43,7 @@ function App() {
 
               <Route
                 path='/home'
-                element={<ProtectedRoute><Home></Home></ProtectedRoute>}
+                element={<Home />}
               >
               </Route>
 

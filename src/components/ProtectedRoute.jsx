@@ -5,7 +5,5 @@ export const ProtectedRoute = ({children}) => {
     
     const {user} = useAuth();
 
-    if(!user) return <Navigate to={'/login'}></Navigate>
-
     return children;
 }
