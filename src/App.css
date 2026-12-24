@@ -49,6 +49,16 @@ html body{
   overflow-x: hidden;
 }
 
+#root > div:first-child{
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+#root > div:first-child button{
+  height: 48px;
+  font-size: 18px;
+}
+
 .card {
   margin: 2rem;
 }
@@ -66,10 +76,10 @@ html body{
 }
 
 .title{
-  margin: 0;
+  margin: 0 0 0 6px;
   padding: 0;
   color: white;
-  font-size: 30px;
+  font-size: 44px;
 }
 
 .error{
