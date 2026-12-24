@@ -50,7 +50,7 @@ html body{
 }
 
 .card {
-  margin: 2rem;
+  margin: 3rem;
 }
 
 .read-the-docs {
@@ -69,7 +69,7 @@ html body{
   margin: 0;
   padding: 0;
   color: white;
-  font-size: 30px;
+  font-size: 45px;
 }
 
 .error{
@@ -94,18 +94,29 @@ html body{
 .auth-container {
   padding: 0;
   background-color: white;
-  border-radius: 0.5rem;
-  max-width: 1000px;
+  border-radius: 0.75rem;
+  max-width: 1500px;
   margin: 0 auto;
   display: flex;
   flex-direction: column; /* Cambia a columna para mejor manejo responsivo */
 }
 
 @media(min-width: 768px){
+  #root > div:first-child{
+    padding: 15px !important;
+  }
+
+  #root > div:first-child .ant-btn{
+    height: 48px;
+    padding: 0 22.5px;
+    font-size: 21px;
+  }
+
   .auth-container{
     flex-direction: row;
-    margin-top: 4rem;
-    max-height: 500px;
+    margin-top: 6rem;
+    height: 750px;
+    max-height: 750px;
   }
 }
 
@@ -114,8 +125,8 @@ html body{
 }
 
 .auth-fields, .register-fields {
-  margin: 1rem 3rem;
-  padding-bottom: 2rem;
+  margin: 1.5rem 4.5rem;
+  padding-bottom: 3rem;
   flex: 1; /* Permite que el formulario tome el espacio restante */
 }
 
@@ -130,17 +141,52 @@ html body{
 @media(min-width: 768px){
   .auth-fields{
     width: 50%;
-    margin: 4rem 3rem;
+    margin: 6rem 4.5rem;
   }
   .auth-fields h2{
-    margin-bottom: 5rem;
+    margin-bottom: 7.5rem;
+    font-size: 31.5px;
   }
 
   .register-fields{
-    margin-top: 3rem;
+    margin-top: 4.5rem;
   }
   .register-fields h2{
-    margin-bottom: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .auth-fields label, .register-fields label{
+    font-size: 21px;
+  }
+
+  .auth-fields .ant-row, .register-fields .ant-row{
+    row-gap: 24px;
+  }
+
+  .auth-fields .ant-input-lg,
+  .register-fields .ant-input-lg,
+  .auth-fields .ant-input-affix-wrapper-lg,
+  .register-fields .ant-input-affix-wrapper-lg{
+    min-height: 60px;
+    padding: 11px 16.5px;
+    font-size: 24px;
+  }
+
+  .auth-fields .ant-input-affix-wrapper-lg .ant-input,
+  .register-fields .ant-input-affix-wrapper-lg .ant-input{
+    font-size: 24px;
+  }
+
+  .auth-fields > div:last-child,
+  .register-fields > div:last-child{
+    margin-top: 48px !important;
+  }
+
+  .auth-fields > div:last-child .ant-btn,
+  .register-fields > div:last-child .ant-btn{
+    height: 48px;
+    padding: 0 22.5px;
+    font-size: 21px;
   }
 }
 
