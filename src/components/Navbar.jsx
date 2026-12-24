@@ -87,13 +87,68 @@ export default function Navbar() {
   }
 
   return (
-    <div style={
-      {
-        backgroundColor: '#722ed1',
-        width: '100%',
-        padding: '10px'
+    <div
+      className='navbar'
+      style={
+        {
+          backgroundColor: '#722ed1',
+          width: '100%',
+          padding: '15px'
+        }
       }
-    }>
+    >
+      <style>{`
+        .navbar .title {
+          font-size: 45px;
+        }
+
+        .navbar .ant-btn {
+          min-height: 48px;
+          padding: 0 22.5px;
+          font-size: 21px;
+        }
+
+        .auth-container {
+          width: 1500px !important;
+          height: 750px !important;
+          margin: 96px auto 0 !important;
+        }
+
+        .auth-fields {
+          margin: 96px 72px !important;
+          padding-bottom: 48px !important;
+        }
+
+        .auth-fields h2 {
+          margin-bottom: 120px !important;
+          font-size: 31.5px;
+        }
+
+        .auth-fields > .ant-row {
+          row-gap: 24px !important;
+        }
+
+        .auth-fields .ant-input-lg,
+        .auth-fields .ant-input-affix-wrapper-lg {
+          min-height: 60px;
+          padding: 11px 16.5px;
+          font-size: 24px;
+        }
+
+        .auth-fields .ant-input-affix-wrapper-lg .ant-input {
+          font-size: 24px;
+        }
+
+        .auth-fields .ant-btn {
+          min-height: 48px;
+          padding: 0 22.5px;
+          font-size: 21px;
+        }
+
+        .auth-fields > div:last-child {
+          margin-top: 48px !important;
+        }
+      `}</style>
       <Row>
         <Col xs={24}>
             <div style={
