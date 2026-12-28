@@ -136,8 +136,15 @@ export default function Home() {
             xs={24}
             md={12}
             className={`form-task-container ${editTask ? 'add-height' : ''}`}
+            style={{
+              boxSizing: 'border-box',
+              minHeight: '480px',
+              padding: '40px 48px 36px',
+            }}
           >
-            <h2>{editTask ? 'Editar Tarea' : 'Agregar Tarea'}</h2>
+            <h2 style={{ margin: '0 0 48px' }}>
+              {editTask ? 'Editar Tarea' : 'Agregar Tarea'}
+            </h2>
 
             <div className='field'>
               <label style={{ color: 'black', fontWeight: 'bold' }}>
@@ -147,6 +154,7 @@ export default function Home() {
                 size='large'
                 placeholder='Título'
                 className='input'
+                style={{ height: '58px' }}
                 value={title}
                 onChange={changeTitle}
               ></Input>
@@ -154,7 +162,7 @@ export default function Home() {
 
             <TextArea
               placeholder='Descripción de la tarea...'
-              style={{ marginTop: '1rem', height: '100px' }}
+              style={{ marginTop: '1.5rem', height: '152px' }}
               className='input text-area'
               value={content}
               onChange={changeContent}
@@ -164,9 +172,10 @@ export default function Home() {
               color='purple'
               variant='solid'
               style={{
-                marginTop: '1.5rem',
+                marginTop: '2rem',
                 display: 'inline-block',
                 width: '100%',
+                height: '48px',
                 fontWeight: 'bold',
               }}
               onClick={editTask ? updateTask : createTask}
