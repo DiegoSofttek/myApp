@@ -49,6 +49,15 @@ html body{
   overflow-x: hidden;
 }
 
+#root > div:first-child{
+  padding: 0;
+}
+
+#root > div:first-child > div:first-child{
+  width: 100%;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
 .card {
   margin: 2rem;
 }

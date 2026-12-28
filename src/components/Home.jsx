@@ -127,8 +127,152 @@ export default function Home() {
   );
 
   return (
-    <div>
-      <h2 style={{ color: 'black' }}>Lista de Tareas</h2>
+    <>
+      <style>{`
+        #root > div:first-of-type {
+          min-height: 81px !important;
+          padding: 0 !important;
+          width: 150% !important;
+          zoom: 0.6666667;
+        }
+
+        #root > div:first-of-type .title {
+          font-size: 45px !important;
+          line-height: 51px !important;
+        }
+
+        #root > div:first-of-type h2 {
+          font-size: 30px !important;
+          line-height: 36px !important;
+        }
+
+        #root > div:first-of-type .ant-btn {
+          height: 48px !important;
+          padding: 0 23px !important;
+          font-size: 21px !important;
+        }
+
+        .card {
+          margin: 64px 48px 0 !important;
+        }
+
+        .home-page > h2 {
+          font-size: 36px;
+          line-height: 43px;
+        }
+
+        .home-page .tasks-container {
+          gap: 62px;
+          margin-top: 48px;
+        }
+
+        .home-page .form-task-container {
+          box-sizing: border-box;
+          flex: 0 0 675px;
+          width: 675px;
+          min-height: 480px;
+          padding: 32px 48px;
+        }
+
+        .home-page .form-task-container h2 {
+          margin-bottom: 48px;
+          font-size: 36px;
+          line-height: 43px;
+        }
+
+        .home-page .field {
+          gap: 24px;
+          font-size: 24px;
+          line-height: 36px;
+        }
+
+        .home-page .input.ant-input,
+        .home-page .text-area.ant-input {
+          font-size: 24px;
+        }
+
+        .home-page .field .ant-input {
+          height: 60px;
+          padding: 11px 17px;
+        }
+
+        .home-page .text-area.ant-input {
+          height: 150px !important;
+          margin-top: 24px !important;
+          padding: 11px 17px;
+        }
+
+        .home-page .form-task-container > .ant-btn {
+          height: 48px;
+          margin-top: 36px !important;
+          font-size: 21px;
+        }
+
+        .home-page .list-tasks-container {
+          flex: 0 0 1050px;
+          width: 1050px;
+          margin: 0;
+        }
+
+        .home-page .task-container {
+          width: 1050px;
+          min-height: 220px;
+          margin-bottom: 24px;
+        }
+
+        .home-page .task-content {
+          min-height: 218px;
+        }
+
+        .home-page .task-header {
+          margin: 0 24px;
+          min-height: 87px;
+        }
+
+        .home-page .task-header h3 {
+          font-size: 36px;
+          line-height: 43px;
+        }
+
+        .home-page .task-description p {
+          margin: 12px 24px;
+          font-size: 24px;
+          line-height: 36px;
+        }
+
+        .home-page .task-footer {
+          margin: 24px;
+          min-height: 36px;
+        }
+
+        .home-page .task-footer h4 {
+          font-size: 24px;
+          line-height: 36px;
+        }
+
+        .home-page .task-footer h5 {
+          font-size: 18px;
+          line-height: 27px;
+        }
+
+        .home-page .task-action {
+          flex: 0 0 123px;
+          width: 123px;
+          min-height: 218px;
+        }
+
+        .home-page .task-action button {
+          padding: 0 48px;
+          font-size: 24px;
+        }
+
+        .home-page .ant-pagination {
+          margin-top: 24px !important;
+        }
+      `}</style>
+
+      <div className='home-page'>
+        <h2 style={{ color: 'black' }}>Lista de Tareas</h2>
 
       <div className='tasks-container'>
         {userPermission.Write && (
@@ -269,6 +413,7 @@ export default function Home() {
           ></Pagination>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

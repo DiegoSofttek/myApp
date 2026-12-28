@@ -12,7 +12,7 @@ import Navbar from './components/Navbar';
 
 function App() {
   return (
-    <>
+    <div>
       <BrowserRouter>
         <AuthProvider>
           
@@ -52,7 +52,7 @@ function App() {
           </div>
         </AuthProvider>
       </BrowserRouter>
-    </>
+    </div>
   )
 }
 
