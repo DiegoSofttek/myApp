@@ -53,6 +53,16 @@ html body{
   margin: 2rem;
 }
 
+@media (min-width: 768px) {
+  .card {
+    margin: 92px 3rem 3rem;
+  }
+
+  .card > h2 {
+    font-size: 2.25rem;
+  }
+}
+
 .read-the-docs {
   color: #888;
 }
@@ -188,7 +198,10 @@ html body{
 @media(min-width: 768px){
   .tasks-container{
     flex-direction: row;
-    gap: 2rem;
+    justify-content: flex-start;
+    gap: 62px;
+    margin-top: 2.75rem;
+    margin-left: 0;
   }
 }
 
@@ -205,18 +218,39 @@ html body{
   box-shadow: 0px 4px 10px rgb(0, 0, 0, 0.5);
 }
 .form-task-container h2{
-  margin: 0 0 2rem 0;
+  margin: 0 0 3rem 0;
   color: var(--orange);
+  font-size: 2.25rem;
+}
+.form-task-container .field{
+  gap: 1.5rem;
+}
+.form-task-container .field label{
+  font-size: 1.25rem;
 }
 .form-task-container .text-area{
   resize: none;
+  height: 150px !important;
+  font-size: 1.5rem;
+}
+.form-task-container .ant-input{
+  height: 60px;
+  font-size: 1.5rem;
+}
+.form-task-container .ant-btn{
+  height: 48px;
+  margin-top: 36px;
+  font-size: 1.25rem;
 }
 .add-height{
   max-height: 360px;
 }
 @media(min-width: 768px){
   .form-task-container{
-    width: 450px;
+    width: 675px;
+    min-height: 375px;
+    max-height: 480px;
+    padding: 1.5rem 3rem;
     margin-bottom: 0;
     position: -webkit-sticky;
     position: sticky;
@@ -239,12 +273,12 @@ html body{
 }
 @media(min-width: 768px){
   .list-tasks-container{
-    width: 700px;
-    margin: 0 auto;
+    width: 1050px;
+    margin: 0;
     padding: 0;
   }
   .list-tasks-container.read-delete{
-    margin: 0 auto;
+    margin: 0;
   }
 }
 
