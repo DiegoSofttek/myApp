@@ -50,7 +50,11 @@ html body{
 }
 
 .card {
-  margin: 2rem;
+  margin: 3.5rem 2rem 2rem;
+}
+
+.card > h2{
+  font-size: 2.25rem;
 }
 
 .read-the-docs {
@@ -70,6 +74,32 @@ html body{
   padding: 0;
   color: white;
   font-size: 30px;
+}
+
+@media(min-width: 768px){
+  #root > div:first-child:has(> .ant-row){
+    height: 80px;
+    padding: 16px 20px;
+  }
+
+  #root > div:first-child:has(> .ant-row) > .ant-row{
+    height: 48px;
+    align-items: center;
+  }
+
+  #root > div:first-child:has(> .ant-row) .title{
+    font-size: 3rem;
+  }
+
+  #root > div:first-child:has(> .ant-row) h2{
+    font-size: 1.875rem;
+  }
+
+  #root > div:first-child:has(> .ant-row) .ant-btn{
+    height: 48px;
+    padding: 0 24px;
+    font-size: 1.3125rem;
+  }
 }
 
 .error{
@@ -183,7 +213,7 @@ html body{
 .tasks-container{
   display: flex;
   flex-direction: column;
-  margin-top: 2rem;
+  margin-top: 2.5rem;
 }
 @media(min-width: 768px){
   .tasks-container{
@@ -217,10 +247,34 @@ html body{
 @media(min-width: 768px){
   .form-task-container{
     width: 450px;
+    min-height: 480px;
+    max-height: 480px;
+    padding: 1.5rem 3rem;
     margin-bottom: 0;
     position: -webkit-sticky;
     position: sticky;
     top: 1rem;
+  }
+
+  .form-task-container h2{
+    margin-bottom: 3rem;
+    font-size: 2.25rem;
+  }
+
+  .form-task-container .ant-input-lg{
+    height: 60px;
+    font-size: 1.5rem;
+  }
+
+  .form-task-container textarea.ant-input{
+    min-height: 150px;
+    font-size: 1.5rem;
+  }
+
+  .form-task-container .ant-btn{
+    height: 48px;
+    margin-top: 2.25rem;
+    font-size: 1.3125rem;
   }
 }
 
@@ -239,12 +293,13 @@ html body{
 }
 @media(min-width: 768px){
   .list-tasks-container{
-    width: 700px;
-    margin: 0 auto;
+    width: 1050px;
+    max-width: calc(100vw - 514px);
+    margin: 0 0 0 auto;
     padding: 0;
   }
   .list-tasks-container.read-delete{
-    margin: 0 auto;
+    margin: 0 0 0 auto;
   }
 }
 
@@ -268,6 +323,7 @@ html body{
   .task-container{
     flex-direction: row;
     align-items: stretch; /* Asegura que los elementos hijos tomen toda la altura disponible */
+    min-height: 220px;
   }
 }
 
@@ -288,10 +344,23 @@ html body{
   font-size: 1.4rem;
 }
 @media(min-width: 768px){
+  .task-content{
+    padding-top: 1.5rem;
+    padding-bottom: 1rem;
+  }
   .task-header{
     justify-content: start;
     align-items: start;
-    margin: 0 1rem;
+    margin: 0 1.5rem;
+  }
+  .task-header h3{
+    margin: 0 0 0.5rem 0;
+    font-size: 2rem;
+  }
+  .task-description p{
+    margin-right: 1.5rem;
+    margin-left: 1.5rem;
+    font-size: 1.5rem;
   }
 }
 
@@ -317,10 +386,12 @@ html body{
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    margin: 1rem;
+    margin: 1.5rem;
+    font-size: 1.25rem;
   }
   .task-footer h5{
     margin: 0;
+    font-size: 1.25rem;
   }
 }
 
@@ -347,18 +418,33 @@ html body{
 }
 @media(min-width: 768px){
   .task-action{
-    flex-grow: 0; /* Evita que el botón crezca más de lo necesario */
-    width: auto; /* Permite que el botón se ajuste automáticamente */
+    flex: 0 0 123px;
+    width: 123px;
     flex-direction: column;
   }
   .task-action button{
     height: 100%;
     padding: 0 2rem;
+    font-size: 1.5rem;
   }
   .btn-edit{
     border-radius: 0 0.5rem 0 0;
   }
   .btn-delete{
     border-radius: 0 0 0.5rem 0;
+  }
+
+  .list-tasks-container .ant-pagination{
+    margin-top: 1.5rem;
+  }
+  .list-tasks-container .ant-pagination-item,
+  .list-tasks-container .ant-pagination-prev,
+  .list-tasks-container .ant-pagination-next{
+    min-width: 48px;
+    height: 48px;
+    line-height: 46px;
+  }
+  .list-tasks-container .ant-pagination-item a{
+    font-size: 1.25rem;
   }
 }

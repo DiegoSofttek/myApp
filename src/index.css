@@ -67,3 +67,69 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+/* Restore the intended desktop scale and vertical rhythm. */
+#root > div:first-child {
+  box-sizing: border-box;
+  height: 80px;
+  padding: 16px 20px;
+}
+
+#root > div:first-child .title {
+  font-size: 44px;
+  line-height: 48px;
+  margin: 0;
+}
+
+#root > div:first-child h2 {
+  font-size: 30px;
+  line-height: 36px;
+}
+
+#root > div:first-child button {
+  height: 48px;
+  padding: 0 24px;
+  font-size: 20px;
+}
+
+.card {
+  margin: 64px 32px 32px;
+}
+
+.card > div > h2 {
+  font-size: 36px;
+  line-height: 43px;
+}
+
+.tasks-container {
+  margin-top: 43px;
+}
+
+.form-task-container {
+  height: 480px;
+  padding: 40px 48px;
+}
+
+.form-task-container h2 {
+  font-size: 36px;
+  line-height: 43px;
+  margin-bottom: 40px;
+}
+
+.form-task-container .field,
+.form-task-container .field input {
+  height: 58px;
+}
+
+.form-task-container textarea {
+  height: 150px;
+}
+
+.form-task-container button {
+  height: 48px;
+  margin-top: 32px;
+}
+
+.task-container {
+  height: 220px;
+}
