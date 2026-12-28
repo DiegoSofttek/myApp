@@ -130,23 +130,55 @@ export default function Home() {
     <div>
       <h2 style={{ color: 'black' }}>Lista de Tareas</h2>
 
-      <div className='tasks-container'>
+      <div
+        className='tasks-container'
+        style={{
+          boxSizing: 'border-box',
+          gap: '62px',
+          padding: '16px',
+        }}
+      >
         {userPermission.Write && (
           <div
             xs={24}
             md={12}
             className={`form-task-container ${editTask ? 'add-height' : ''}`}
+            style={{
+              boxSizing: 'border-box',
+              width: '675px',
+              minWidth: '675px',
+              minHeight: '480px',
+              padding: '40px 48px',
+            }}
           >
-            <h2>{editTask ? 'Editar Tarea' : 'Agregar Tarea'}</h2>
+            <h2
+              style={{
+                fontSize: '36px',
+                lineHeight: '43px',
+                margin: '0 0 44px',
+              }}
+            >
+              {editTask ? 'Editar Tarea' : 'Agregar Tarea'}
+            </h2>
 
-            <div className='field'>
-              <label style={{ color: 'black', fontWeight: 'bold' }}>
+            <div
+              className='field'
+              style={{ alignItems: 'center', height: '60px' }}
+            >
+              <label
+                style={{
+                  color: 'black',
+                  fontWeight: 'bold',
+                  fontSize: '20px',
+                }}
+              >
                 Título:
               </label>
               <Input
                 size='large'
                 placeholder='Título'
                 className='input'
+                style={{ height: '60px', fontSize: '20px' }}
                 value={title}
                 onChange={changeTitle}
               ></Input>
@@ -154,7 +186,7 @@ export default function Home() {
 
             <TextArea
               placeholder='Descripción de la tarea...'
-              style={{ marginTop: '1rem', height: '100px' }}
+              style={{ marginTop: '24px', height: '150px', fontSize: '20px' }}
               className='input text-area'
               value={content}
               onChange={changeContent}
@@ -164,9 +196,11 @@ export default function Home() {
               color='purple'
               variant='solid'
               style={{
-                marginTop: '1.5rem',
+                marginTop: '36px',
                 display: 'inline-block',
                 width: '100%',
+                height: '48px',
+                fontSize: '20px',
                 fontWeight: 'bold',
               }}
               onClick={editTask ? updateTask : createTask}
@@ -200,6 +234,11 @@ export default function Home() {
               ? 'read-delete'
               : ''
           }`}
+          style={{
+            width: '1050px',
+            minWidth: '1050px',
+            margin: 0,
+          }}
         >
           {/* {tasks.length > 0 &&
                 <ul>
