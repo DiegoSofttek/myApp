@@ -127,7 +127,121 @@ export default function Home() {
   );
 
   return (
-    <div>
+    <div className='home-content'>
+      <style>{`
+        .home-content {
+          padding-top: 7px;
+        }
+
+        .home-content > h2 {
+          color: black;
+          font-size: 36px;
+          line-height: 54px;
+        }
+
+        .home-content .tasks-container {
+          margin-top: 33px;
+          gap: 32px;
+        }
+
+        .home-content .form-task-container {
+          box-sizing: border-box;
+          flex: 0 0 675px;
+          width: 675px;
+          min-height: 480px;
+          margin-left: 16px;
+          padding: 24px 48px;
+        }
+
+        .home-content .form-task-container h2 {
+          margin-bottom: 48px;
+          font-size: 36px;
+          line-height: 54px;
+        }
+
+        .home-content .form-task-container .field {
+          height: 60px;
+          gap: 24px;
+        }
+
+        .home-content .form-task-container .field label {
+          font-size: 24px;
+          line-height: 60px;
+        }
+
+        .home-content .form-task-container .ant-input-lg {
+          height: 60px;
+          font-size: 24px;
+        }
+
+        .home-content .form-task-container .text-area {
+          height: 150px !important;
+          margin-top: 24px !important;
+          font-size: 21px;
+        }
+
+        .home-content .form-task-container .ant-btn {
+          height: 48px;
+          margin-top: 36px !important;
+          font-size: 21px;
+        }
+
+        .home-content .form-task-container .ant-btn + .ant-btn {
+          margin-top: 12px !important;
+        }
+
+        .home-content .list-tasks-container {
+          margin-left: 41px;
+        }
+
+        .home-content .task-container {
+          min-height: 220px;
+          margin-bottom: 24px;
+        }
+
+        .home-content .task-header {
+          min-height: 87px;
+          margin: 0 24px;
+        }
+
+        .home-content .task-header h3 {
+          margin: 24px 0 12px;
+          font-size: 32px;
+          line-height: 48px;
+        }
+
+        .home-content .task-description p {
+          margin: 12px 24px;
+          font-size: 20px;
+          line-height: 30px;
+        }
+
+        .home-content .task-footer {
+          margin: 24px;
+          font-size: 20px;
+        }
+
+        .home-content .task-footer h4 {
+          font-size: 24px;
+        }
+
+        .home-content .task-footer h5 {
+          font-size: 20px;
+        }
+
+        .home-content .task-action {
+          flex: 0 0 123px;
+        }
+
+        .home-content .task-action button {
+          padding: 0 48px;
+        }
+
+        .home-content .ant-pagination {
+          margin-top: 24px !important;
+        }
+      `}</style>
+
       <h2 style={{ color: 'black' }}>Lista de Tareas</h2>
 
       <div className='tasks-container'>
