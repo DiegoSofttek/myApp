@@ -18,7 +18,17 @@ function App() {
           
           <Navbar></Navbar>
 
-          <div className='card'>
+          <style>{`
+            .main-content-card:has(.tasks-container) {
+              margin-top: 62px;
+            }
+
+            .main-content-card:has(.tasks-container) .tasks-container {
+              margin-top: 58px;
+            }
+          `}</style>
+
+          <div className='card main-content-card'>
             <Routes>
 
               {/* Redireccion automática según estado del usuario */}

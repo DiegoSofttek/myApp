@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useAuth } from '../hooks/useAuth';
 import { useNavigate } from 'react-router-dom';
-import { Button, Col, Input, Pagination, Row } from 'antd';
+import { Button, Col, ConfigProvider, Input, Pagination, Row } from 'antd';
 import TextArea from 'antd/es/input/TextArea';
 import { DeleteFilled, EditFilled } from '@ant-design/icons';
 import Swal from 'sweetalert2';
@@ -130,23 +130,53 @@ export default function Home() {
     <div>
       <h2 style={{ color: 'black' }}>Lista de Tareas</h2>
 
-      <div className='tasks-container'>
+      <div
+        className='tasks-container'
+        style={{
+          padding: '0 16px',
+          gap: '74px',
+          boxSizing: 'border-box',
+          alignItems: 'flex-start',
+        }}
+      >
         {userPermission.Write && (
           <div
             xs={24}
             md={12}
             className={`form-task-container ${editTask ? 'add-height' : ''}`}
+            style={{
+              width: '675px',
+              minHeight: '480px',
+              padding: '40px 48px',
+              boxSizing: 'border-box',
+              flexShrink: 0,
+            }}
           >
-            <h2>{editTask ? 'Editar Tarea' : 'Agregar Tarea'}</h2>
+            <h2
+              style={{
+                fontSize: '36px',
+                lineHeight: 1.2,
+                margin: '0 0 40px',
+              }}
+            >
+              {editTask ? 'Editar Tarea' : 'Agregar Tarea'}
+            </h2>
 
             <div className='field'>
-              <label style={{ color: 'black', fontWeight: 'bold' }}>
+              <label
+                style={{
+                  color: 'black',
+                  fontWeight: 'bold',
+                  fontSize: '22px',
+                }}
+              >
                 Título:
               </label>
               <Input
                 size='large'
                 placeholder='Título'
                 className='input'
+                style={{ height: '59px', fontSize: '20px' }}
                 value={title}
                 onChange={changeTitle}
               ></Input>
@@ -154,7 +184,7 @@ export default function Home() {
 
             <TextArea
               placeholder='Descripción de la tarea...'
-              style={{ marginTop: '1rem', height: '100px' }}
+              style={{ marginTop: '24px', height: '151px', fontSize: '20px' }}
               className='input text-area'
               value={content}
               onChange={changeContent}
@@ -164,9 +194,11 @@ export default function Home() {
               color='purple'
               variant='solid'
               style={{
-                marginTop: '1.5rem',
+                marginTop: '32px',
                 display: 'inline-block',
                 width: '100%',
+                height: '48px',
+                fontSize: '20px',
                 fontWeight: 'bold',
               }}
               onClick={editTask ? updateTask : createTask}
@@ -200,6 +232,11 @@ export default function Home() {
               ? 'read-delete'
               : ''
           }`}
+          style={{
+            width: '1050px',
+            margin: 0,
+            flexShrink: 0,
+          }}
         >
           {/* {tasks.length > 0 &&
                 <ul>
@@ -211,25 +248,65 @@ export default function Home() {
 
           {paginatedTasks.length > 0 ? (
             paginatedTasks.map((task, index) => (
-              <div className='task-container' key={index}>
-                <div className='task-content'>
-                  <div className='task-header'>
-                    <h3>{task.title}</h3>
+              <div
+                className='task-container'
+                key={index}
+                style={{
+                  height: '220px',
+                  minHeight: '220px',
+                  margin: '0 0 24px',
+                }}
+              >
+                <div
+                  className='task-content'
+                  style={{
+                    width: '88%',
+                    flex: '0 0 88%',
+                    boxSizing: 'border-box',
+                  }}
+                >
+                  <div
+                    className='task-header'
+                    style={{ margin: '0 24px' }}
+                  >
+                    <h3
+                      style={{
+                        margin: '32px 0 16px',
+                        fontSize: '32px',
+                        lineHeight: 1.2,
+                      }}
+                    >
+                      {task.title}
+                    </h3>
                   </div>
 
                   <div className='task-description'>
-                    <p>{task.content}</p>
+                    <p
+                      style={{
+                        margin: '16px 24px',
+                        fontSize: '22px',
+                        lineHeight: 1.3,
+                      }}
+                    >
+                      {task.content}
+                    </p>
                   </div>
 
-                  <div className='task-footer'>
-                    <h4>{task.creator}</h4>
-                    <h5>
+                  <div
+                    className='task-footer'
+                    style={{ margin: '20px 24px' }}
+                  >
+                    <h4 style={{ fontSize: '22px' }}>{task.creator}</h4>
+                    <h5 style={{ fontSize: '18px' }}>
                       {formatDate(convertTimestampToDate(task.created_at))}
                     </h5>
                   </div>
                 </div>
 
-                <div className='task-action'>
+                <div
+                  className='task-action'
+                  style={{ width: '12%', flex: '0 0 12%' }}
+                >
                   {userPermission.Write && task.creator === user.email && (
                     <button
                       onClick={() => startEdit(task)}
@@ -238,6 +315,7 @@ export default function Home() {
                           ? 'border-radius'
                           : ''
                       }`}
+                      style={{ flex: 1, width: '100%', padding: 0 }}
                     >
                       <EditFilled></EditFilled>
                     </button>
@@ -249,6 +327,7 @@ export default function Home() {
                       className={`btn-delete ${
                         userPermission.Delete ? 'border-radius' : ''
                       }`}
+                      style={{ flex: 1, width: '100%', padding: 0 }}
                     >
                       <DeleteFilled></DeleteFilled>
                     </button>
@@ -260,13 +339,20 @@ export default function Home() {
             <h4 style={{ marginTop: '1rem' }}>No hay tareas para mostrar</h4>
           )}
 
-          <Pagination
-            current={currentPage}
-            pageSize={pageSize}
-            total={tasks.length}
-            onChange={handlePageChange}
-            style={{ marginTop: '1rem', textAlign: 'center' }}
-          ></Pagination>
+          <ConfigProvider
+            theme={{
+              token: { fontSize: 20 },
+              components: { Pagination: { itemSize: 48 } },
+            }}
+          >
+            <Pagination
+              current={currentPage}
+              pageSize={pageSize}
+              total={tasks.length}
+              onChange={handlePageChange}
+              style={{ marginTop: '1.5rem', textAlign: 'center' }}
+            ></Pagination>
+          </ConfigProvider>
         </div>
       </div>
     </div>
