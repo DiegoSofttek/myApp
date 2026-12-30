@@ -91,7 +91,7 @@ export default function Navbar() {
       {
         backgroundColor: '#722ed1',
         width: '100%',
-        padding: '10px'
+        padding: '13px 20px'
       }
     }>
       <Row>
@@ -104,19 +104,19 @@ export default function Navbar() {
                 }
               }>
 
-              <h1 className='title' style={{margin: '0', padding: '0'}}>
+              <h1 className='title' style={{margin: '0', padding: '0', fontSize: '44px'}}>
                 To-Do List
               </h1>
 
               { user ? 
                 (
                   <>
-                    <div style={{display: 'flex', gap: '1rem', alignItems: 'center', justifyContent: 'center'}}>
-                      <h2 style={{color: 'white', fontSize: '20px', margin: '0'}}>
+                    <div style={{display: 'flex', gap: '1.5rem', alignItems: 'center', justifyContent: 'center'}}>
+                      <h2 style={{color: 'white', fontSize: '30px', margin: '0'}}>
                         { localUser && <>Hola {localUser.name} {localUser.lastname}</>}
                         {/* {localUser && <>{name + ' ' + lastname}</>}  */}
                       </h2>
-                      <Button onClick={logout} color='red' variant='solid' style={{fontWeight: 'bold'}}>Log Out</Button>
+                      <Button onClick={logout} color='red' variant='solid' style={{fontWeight: 'bold', fontSize: '20px', height: '48px', padding: '0 24px'}}>Log Out</Button>
                     </div>
                   </>
                 )
